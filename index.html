@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toop Cor - Recuperação Natural</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #111;
+  }
+  header {
+    max-width: 1150px;
+    margin: auto;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  header img {
+    width: 260px;
+    border-radius: 12px;
+  }
+  .headline h1 {
+    font-size: 34px;
+    margin: 0 0 12px;
+  }
+  .headline p {
+    font-size: 18px;
+    margin: 0;
+  }
+
+  .offers {
+    max-width: 1150px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+  }
+  .card {
+    border: 2px solid #eaeaea;
+    border-radius: 16px;
+    padding: 20px;
+    background: #fafafa;
+    text-align: center;
+  }
+  .card.best {
+    border-color: #0bd265;
+    box-shadow: 0 0 12px rgba(11,210,101,0.35);
+  }
+  .card h2 {
+    margin: 0 0 10px;
+    font-size: 26px;
+  }
+  .price {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 15px 0;
+  }
+  .cta {
+    display: block;
+    background: #0bd265;
+    padding: 15px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+  }
+  .cta:hover { background: #11ee77; }
+
+  .spec-block {
+    max-width: 1150px;
+    margin: 30px auto;
+    display: flex;
+    background: #f2f2f2;
+    padding: 16px;
+    border-radius: 14px;
+    gap: 20px;
+  }
+  .spec-block img {
+    width: 140px;
+    border-radius: 10px;
+  }
+  .spec-text { font-size: 16px; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="https://i.supaimg.com/3bcb0388-a26f-4f13-8e7b-aec4567f5e34.jpg" />
+  <div class="headline">
+    <h1>Recupere a Cor Natural do Seu Cabelo</h1>
+    <p>Sem química. Sem tinta. Resultados reais e naturais.</p>
+  </div>
+</header>
+
+<section class="offers">
+  <div class="card">
+    <h2>1 Frasco (Teste)</h2>
+    <p>Ideal para começar</p>
+    <div class="price">R$ 197,00</div>
+    <a class="cta" href="https://entrega.logzz.com.br/pay/mem0gp0y4/lpezi-1-frasco">Quero Testar</a>
+  </div>
+
+  <div class="card best">
+    <h2>3 Frascos (Mais Vendido)</h2>
+    <p>Tratamento completo para acelerar resultados</p>
+    <div class="price">R$ 297,00</div>
+    <a class="cta" href="https://entrega.logzz.com.br/pay/mem0gp0y4/ydsjt-3-frascos">Comprar com Desconto</a>
+  </div>
+
+  <div class="card">
+    <h2>5 Frascos (Máxima Economia)</h2>
+    <p>Melhor custo-benefício</p>
+    <div class="price">R$ 397,00</div>
+    <a class="cta" href="https://entrega.logzz.com.br/pay/mem0gp0y4/qkduk-5-frascos">Garantir Oferta</a>
+  </div>
+</section>
+
+<section style="background:#fff3d6;padding:20px;border-radius:12px;margin:30px 0;text-align:center;border:1px solid #f5d9a1;max-width:1150px;margin:auto;">
+  <h2 style="color:#333;margin:0;font-size:24px;font-weight:700;">⚠️ Atenção: Oferta por Tempo Limitado</h2>
+  <p style="color:#555;margin-top:10px;font-size:16px;">O estoque promocional pode acabar a qualquer momento.</p>
+  <div id="timer" style="font-size:32px;font-weight:bold;color:#d9534f;margin-top:10px;">05:00</div>
+  <script>
+    let t = 300;
+    setInterval(()=>{
+      if(t <= 0) return;
+      t--;
+      const m = String(Math.floor(t/60)).padStart(2,'0');
+      const s = String(t%60).padStart(2,'0');
+      document.getElementById('timer').innerText = `${m}:${s}`;
+    },1000);
+  </script>
+</section>
+
+<section style="max-width:1150px;margin:auto;background:#eef7ff;padding:20px;border-radius:12px;border:1px solid #c9e3ff;display:flex;gap:20px;align-items:center;">
+  <img src="https://i.supaimg.com/42762096-477c-415f-8f31-b589e6241f94.jpg" style="width:120px;border-radius:10px;" />
+  <div style="color:#333;font-size:16px;">
+    <h3 style="margin:0;font-size:22px;font-weight:700;color:#1b4b8e;">Garantia de 90 Dias</h3>
+    Caso você não veja resultados, você recebe 100% do valor de volta.
+  </div>
+</section>
+
+<section style="margin:40px auto;max-width:1150px;">
+  <h2 style="color:#333;text-align:center;font-size:26px;margin-bottom:20px;font-weight:700;">Provas Sociais</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;">
+    <div style="background:#f7f7f7;border:1px solid #e0e0e0;padding:18px;border-radius:12px;color:#444;">
+      “Meu cabelo voltou a ter vida. Recomendo demais!” <br><strong>— Carla, 49 anos</strong>
+    </div>
+    <div style="background:#f7f7f7;border:1px solid #e0e0e0;padding:18px;border-radius:12px;color:#444;">
+      “Usei por 2 meses e os brancos sumiram muito.” <br><strong>— Marcos, 54 anos</strong>
+    </div>
+    <div style="background:#f7f7f7;border:1px solid #e0e0e0;padding:18px;border-radius:12px;color:#444;">
+      “Parecia que nada ia resolver, mas funcionou comigo.” <br><strong>— Rita, 57 anos</strong>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
